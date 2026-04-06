@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.heemin.korean-filename-normalizer</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <!-- install.sh가 실제 경로로 교체함 -->
+        <string>PYTHON_PATH</string>
+        <string>SCRIPT_PATH</string>
+    </array>
+
+    <!-- 로그인 시 자동 시작 -->
+    <key>RunAtLoad</key>
+    <true/>
+
+    <!-- 비정상 종료 시 재시작 -->
+    <key>KeepAlive</key>
+    <true/>
+
+    <!-- 표준 출력/에러는 logging 모듈이 처리하므로 /dev/null로 -->
+    <key>StandardOutPath</key>
+    <string>/dev/null</string>
+    <key>StandardErrorPath</key>
+    <string>/dev/null</string>
+
+    <!-- 환경 변수: 추가 감시 디렉토리 지정 시 사용 -->
+    <!-- <key>EnvironmentVariables</key>
+    <dict>
+        <key>KOREAN_WATCH_DIRS</key>
+        <string>/Users/USERNAME/extra-folder</string>
+    </dict> -->
+</dict>
+</plist>
